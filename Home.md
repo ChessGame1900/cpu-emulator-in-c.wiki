@@ -1,5 +1,7 @@
-Welcome to the cpu-emulator-in-c wiki!
+``Welcome to the cpu-emulator-in-c wiki!``
  
+``Here will be duplicated manual :)``
+
 For creating varible you need to declare : register dataType value
 Register can be named as register and number ( as example register1) or hexadecimal( 0x000A).
 DataType can be int or char( later will be implemented more dataTypes)) ( value can be string or
